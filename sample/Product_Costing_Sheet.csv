@@ -1,0 +1,51 @@
+Stock Code,Description,UOM,Product Type,Component Cost,Input Quantity,Yield,Product Cost,Component %,What-If Cost,% Cost Variance
+ST01,Steel Beam (H-Section),Units,Bought-In,250.0,12,1.0,3000.0,0.04,3300.0,0.1
+ST02,Steel Studs 10ft,Units,Bought-In,12.5,200,0.95,2631.58,0.03,2894.74,0.1
+WD01,Plywood Sheets 4x8,Sheets,Bought-In,45.0,150,0.9,7500.0,0.09,8250.0,0.1
+WD02,2x4 Timber Framing,Units,Bought-In,8.0,300,0.9,2666.67,0.03,2933.33,0.1
+CN01,Concrete Mix,Bags,Bought-In,6.5,100,0.95,684.21,0.01,752.63,0.1
+RF01,Roof Shingles,Bundles,Bought-In,35.0,50,0.9,1944.44,0.02,2138.89,0.1
+RF02,Roof Underlayment,Rolls,Bought-In,40.0,10,0.95,421.05,0.01,463.16,0.1
+WN01,Double Pane Window (L),Units,Manufactured,350.0,6,1.0,2100.0,0.03,2415.0,0.15
+WN02,Double Pane Window (S),Units,Manufactured,220.0,8,1.0,1760.0,0.02,1936.0,0.1
+DR01,Exterior Door (Steel),Units,Bought-In,400.0,2,1.0,800.0,0.01,880.0,0.1
+DR02,Interior Door (Wood),Units,Bought-In,120.0,8,1.0,960.0,0.01,1056.0,0.1
+FL01,Hardwood Flooring,SqFt,Bought-In,5.5,1200,0.9,7333.33,0.09,8066.67,0.1
+FL02,Ceramic Tile,SqFt,Bought-In,3.0,300,0.95,947.37,0.01,1042.11,0.1
+PL01,Copper Pipe 1/2 inch,Feet,Bought-In,2.5,200,0.95,526.32,0.01,631.58,0.2
+PL02,PVC Pipe 4 inch,Feet,Bought-In,3.0,100,0.95,315.79,0.0,347.37,0.1
+EL01,Romex Wire 14/2,Rolls,Bought-In,120.0,10,0.9,1333.33,0.02,1600.0,0.2
+EL02,Electrical Outlet Box,Units,Bought-In,2.5,50,1.0,125.0,0.0,137.5,0.1
+EL03,Light Switches,Units,Bought-In,3.0,30,1.0,90.0,0.0,99.0,0.1
+EL04,LED Recessed Lights,Units,Bought-In,15.0,40,1.0,600.0,0.01,660.0,0.1
+IN01,Fiberglass Insulation,Rolls,Bought-In,45.0,40,1.0,1800.0,0.02,1980.0,0.1
+DW01,Drywall Sheets 4x8,Sheets,Bought-In,12.0,150,0.9,2000.0,0.03,2200.0,0.1
+PT01,Interior Paint (White),Gallons,Bought-In,35.0,20,1.0,700.0,0.01,770.0,0.1
+PT02,Exterior Paint (Blue),Gallons,Bought-In,45.0,15,1.0,675.0,0.01,742.5,0.1
+PT03,Primer,Gallons,Bought-In,25.0,15,1.0,375.0,0.0,412.5,0.1
+HV01,HVAC Unit (3 Ton),Units,Bought-In,2500.0,1,1.0,2500.0,0.03,3000.0,0.2
+HV02,Ductwork Sheet Metal,SqFt,Bought-In,4.0,300,0.9,1333.33,0.02,1466.67,0.1
+LB01,Labor - Carpenter,Hours,Service,45.0,120,1.0,5400.0,0.07,5940.0,0.1
+LB02,Labor - Electrician,Hours,Service,65.0,60,1.0,3900.0,0.05,4290.0,0.1
+LB03,Labor - Plumber,Hours,Service,60.0,50,1.0,3000.0,0.04,3300.0,0.1
+LB04,Labor - Painter,Hours,Service,40.0,80,1.0,3200.0,0.04,3520.0,0.1
+LB05,Labor - General,Hours,Service,30.0,100,1.0,3000.0,0.04,3300.0,0.1
+FX01,Kitchen Sink (SS),Units,Bought-In,250.0,1,1.0,250.0,0.0,275.0,0.1
+FX02,Bathroom Vanity,Units,Manufactured,400.0,2,1.0,800.0,0.01,880.0,0.1
+FX03,Toilet,Units,Bought-In,150.0,2,1.0,300.0,0.0,330.0,0.1
+FX04,Shower Unit,Units,Bought-In,600.0,2,1.0,1200.0,0.02,1320.0,0.1
+CB01,Kitchen Cabinets,Set,Manufactured,3500.0,1,1.0,3500.0,0.04,3850.0,0.1
+CT01,Granite Countertop,SqFt,Bought-In,60.0,40,0.9,2666.67,0.03,2933.33,0.1
+AP01,Refrigerator,Units,Bought-In,1200.0,1,1.0,1200.0,0.02,1320.0,0.1
+AP02,Oven / Range,Units,Bought-In,900.0,1,1.0,900.0,0.01,990.0,0.1
+AP03,Dishwasher,Units,Bought-In,600.0,1,1.0,600.0,0.01,660.0,0.1
+SC01,Wood Screws (Box),Box,Bought-In,15.0,20,1.0,300.0,0.0,330.0,0.1
+SC02,Drywall Screws (Box),Box,Bought-In,12.0,25,1.0,300.0,0.0,330.0,0.1
+AD01,Construction Glue,Tubes,Bought-In,5.0,50,1.0,250.0,0.0,275.0,0.1
+AD02,Silicone Sealant,Tubes,Bought-In,6.0,20,1.0,120.0,0.0,132.0,0.1
+TR01,Baseboard Trim,Feet,Bought-In,1.5,400,0.9,666.67,0.01,733.33,0.1
+TR02,Crown Molding,Feet,Bought-In,2.5,200,0.9,555.56,0.01,611.11,0.1
+HD01,Door Handles,Units,Bought-In,25.0,10,1.0,250.0,0.0,275.0,0.1
+HD02,Cabinet Pulls,Units,Bought-In,5.0,30,1.0,150.0,0.0,165.0,0.1
+MSC1,Waste Disposal Fee,Units,Service,500.0,1,1.0,500.0,0.01,550.0,0.1
+MSC2,Permits & Inspection,Units,Service,1200.0,1,1.0,1200.0,0.02,1320.0,0.1
